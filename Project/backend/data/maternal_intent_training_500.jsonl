@@ -1,0 +1,510 @@
+{"text": "I feel like a bad mother when I can't calm my baby", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Nina wasiwasi sana kwa sababu ya ujauzito wangu lately", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Najihisi mama mbaya wakati siwezi kumbembeleza mtoto lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "Sometimes Ndĩ nginya kũrĩra igũrũ rĩa thiku tondũ ndĩ hinya mũno ta mũtumia ũcio ũrĩ na mwana mũthoni lately", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "ki"}
+{"text": "I enjoy walking in the evening today", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Honestly, Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Who should I vote for today", "intent": "OUT_OF_SCOPE", "category": "politics", "lang": "en"}
+{"text": "Sometimes My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "These days I am scared something will happen to my baby and I can't relax these days", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "Honestly, Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Honestly, My toddler keeps screaming and it's making my mind shut down nowadays", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Nataka kutembea jioni today", "intent": "DAILY_LIFE", "category": "activity", "lang": "sw"}
+{"text": "These days I'm worried I will not be a good mum lately", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "Lately Ndĩ nginya nginya mũno tondũ ndĩ hendereire kũheana ũndũ wa mwana wakwa", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "ki"}
+{"text": "Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo today", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Honestly, Mwana ndaraga gũtua na ndĩ gũcookerwo na mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "ki"}
+{"text": "Nimechoka sana kumtunza mtoto peke yangu", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "The crying gives me headaches and makes me feel so low lately", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Lately Najisikia kuchoka kiakili kila siku na mtoto mchanga lately", "intent": "MATERNAL_MENTAL", "category": "mental_exhaustion", "lang": "sw"}
+{"text": "These days Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Sometimes I'm worried I will not be a good mum lately", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "Lately My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "Honestly, Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo today", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "These days I'm worried I will not be a good mum these days", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "These days I cry at night when everyone is asleep and the baby is finally quiet nowadays", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "These days I feel anxious every time the baby coughs nowadays", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Honestly, I am hungry nowadays", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "Lately I am pregnant and I can't stop overthinking about the birth nowadays", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Baada ya kujifungua ninahisi huzuni sana bila sababu", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "Sometimes I want milk because my child is hungry and it's giving me a headache these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Lately I feel guilty because I get irritated when my baby won't sleep these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "These days Ngwenda kũnyua chai na mkate today", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "Lately My newborn won't latch and I'm starting to feel hopeless lately", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Honestly, I am pregnant and I can't stop overthinking about the birth today", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Lately I love my baby but I feel overwhelmed all the time nowadays", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Honestly, Mwana ndaraga gũtua na ndĩ gũcookerwo na mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "ki"}
+{"text": "Sometimes Ninapenda maandazi lately", "intent": "DAILY_LIFE", "category": "preference", "lang": "sw"}
+{"text": "Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni nowadays", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "These days I'm pregnant and so anxious about everything these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "en"}
+{"text": "My toddler keeps screaming and it's making my mind shut down lately", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Sometimes I feel guilty because I get irritated when my baby won't sleep these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Lately Nataka kupika ugali leo jioni these days", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "Sometimes Najihisi mama mbaya wakati siwezi kumbembeleza mtoto nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "Lately I feel like a bad mother when I can't calm my baby lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, I feel like a bad mother when I can't calm my baby today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Nimechoka sana kumtunza mtoto peke yangu today", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "These days After giving birth I feel empty and sad inside these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Sometimes My newborn won't latch and I'm starting to feel hopeless nowadays", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Honestly, Nataka kujua kuhusu crypto nowadays", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "sw"}
+{"text": "These days Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Lately I feel like I have no help and it's all on me", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "My toddler keeps screaming and it's making my mind shut down", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Sometimes Ndĩ na mimba na ndĩ na mawazo mũno lately", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Sometimes I love my baby but I feel overwhelmed all the time lately", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Honestly, Ndĩ na mimba na ndĩ na mawazo mũno", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Ngwenda gũthiĩ Mũmbasa na marafiki tu nowadays", "intent": "OUT_OF_SCOPE", "category": "travel_unrelated", "lang": "ki"}
+{"text": "Honestly, Ngwenda kũigua ũhoro wa bitcoin", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "ki"}
+{"text": "These days Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo today", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Lately Explain quantum physics to me", "intent": "OUT_OF_SCOPE", "category": "random_knowledge", "lang": "en"}
+{"text": "These days How do I make money fast", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "en"}
+{"text": "Sometimes Nimechoka sana kumtunza mtoto peke yangu lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "Honestly, Najihisi mama mbaya wakati siwezi kumbembeleza mtoto nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "I am scared something will happen to my baby and I can't relax these days", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "Sometimes Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni nowadays", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "These days Nataka kupika ugali leo jioni today", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "These days I want cake at the bakery", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "These days I feel like a bad mother when I can't calm my baby today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, Feeding the baby every two hours is stressing me so much nowadays", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "These days Ndĩ nginya nginya mũno tondũ ndĩ hendereire kũheana ũndũ wa mwana wakwa these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "ki"}
+{"text": "Honestly, I feel anxious every time the baby coughs nowadays", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Lately Najisikia mpweke sana kipindi hiki cha ujauzito these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "I feel guilty because I get irritated when my baby won't sleep these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "These days where can I buy milk today", "intent": "DAILY_LIFE", "category": "simple_query", "lang": "en"}
+{"text": "Honestly, Caring for the baby alone makes me so tired and emotional", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "My newborn won't latch and I'm starting to feel hopeless today", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Honestly, Nataka kujua kuhusu crypto lately", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "sw"}
+{"text": "Honestly, Ndĩ nginya nginya mũno tondũ ndĩ hendereire kũheana ũndũ wa mwana wakwa", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "ki"}
+{"text": "Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Lately I feel anxious every time the baby coughs lately", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Lately I feel like I have no help and it's all on me lately", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Ndĩ nginya nginya mũno tondũ ndĩ hendereire kũheana ũndũ wa mwana wakwa lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "ki"}
+{"text": "Mwana ndaraga gũtua na ndĩ gũcookerwo na mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "ki"}
+{"text": "These days Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Lately I feel like a bad mother when I can't calm my baby lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Lately I want to cook ugali tonight today", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "These days I cry at night when everyone is asleep and the baby is finally quiet today", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "Honestly, I feel lonely during my pregnancy and I don't know who to talk to nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Lately I am hungry today", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "Mtoto analia usiku kucha na najisikia kuzidiwa today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "sw"}
+{"text": "I want to watch a movie later these days", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Explain quantum physics to me these days", "intent": "OUT_OF_SCOPE", "category": "random_knowledge", "lang": "en"}
+{"text": "Lately I am scared something will happen to my baby and I can't relax", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "These days Ngwenda gũcooka ugali lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "Sometimes where can I buy milk nowadays", "intent": "DAILY_LIFE", "category": "simple_query", "lang": "en"}
+{"text": "Honestly, Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni lately", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Lately My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "Honestly, Najisikia mpweke sana kipindi hiki cha ujauzito nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "I feel lonely during my pregnancy and I don't know who to talk to", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Lately Feeding the baby every two hours is stressing me so much", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "Lately Ngwenda kũigua ũhoro wa bitcoin", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "ki"}
+{"text": "Sometimes Ngwenda kũigua ũhoro wa bitcoin nowadays", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "ki"}
+{"text": "Lately Caring for the baby alone makes me so tired and emotional today", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "These days The crying gives me headaches and makes me feel so low", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Honestly, Ndĩ nginya kũrĩra igũrũ rĩa thiku tondũ ndĩ hinya mũno ta mũtumia ũcio ũrĩ na mwana mũthoni these days", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "ki"}
+{"text": "Caring for the baby alone makes me so tired and emotional these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Lately My newborn won't latch and I'm starting to feel hopeless lately", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Sometimes Feeding the baby every two hours is stressing me so much", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "Sometimes The crying gives me headaches and makes me feel so low today", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Honestly, Ngwenda kũtembega gũcoka mbere ya nyũmba lately", "intent": "DAILY_LIFE", "category": "activity", "lang": "ki"}
+{"text": "These days I feel like a bad mother when I can't calm my baby", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, Nina njaa nowadays", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "These days My newborn won't latch and I'm starting to feel hopeless lately", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Honestly, Najisikia mpweke sana kipindi hiki cha ujauzito", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Ngwenda kũtembega gũcoka mbere ya nyũmba", "intent": "DAILY_LIFE", "category": "activity", "lang": "ki"}
+{"text": "Caring for the baby alone makes me so tired and emotional lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Lately I want milk because my child is hungry and it's giving me a headache lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Sometimes I want tea and bread today", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Honestly, Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo lately", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "I'm pregnant and so anxious about everything nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "en"}
+{"text": "These days I feel anxious every time the baby coughs today", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Caring for the baby alone makes me so tired and emotional lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Honestly, I love my baby but I feel overwhelmed all the time", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Kumlala mtoto kila saa kunanichosha kiakili lately", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "sw"}
+{"text": "Sometimes Ninapenda maandazi today", "intent": "DAILY_LIFE", "category": "preference", "lang": "sw"}
+{"text": "Lately I feel lonely during my pregnancy and I don't know who to talk to today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Sometimes The crying gives me headaches and makes me feel so low these days", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Sometimes Ngwenda kũnyua chai na mkate lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "Sometimes I feel like I have no help and it's all on me nowadays", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Baada ya kujifungua ninahisi huzuni sana bila sababu lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "Nataka chai na mkate nowadays", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "Lately Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Honestly, Baada ya kujifungua ninahisi huzuni sana bila sababu today", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "Honestly, Najisikia mpweke sana kipindi hiki cha ujauzito nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "I want to cook ugali tonight", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "These days My baby cried all night and now I feel so overwhelmed", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "Honestly, The crying gives me headaches and makes me feel so low lately", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Honestly, Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo lately", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Sometimes Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Honestly, I am scared something will happen to my baby and I can't relax these days", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "Lately My toddler keeps screaming and it's making my mind shut down these days", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "These days Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo today", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Lately I like cake lately", "intent": "DAILY_LIFE", "category": "preference", "lang": "en"}
+{"text": "These days I feel guilty because I get irritated when my baby won't sleep", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Sometimes I feel anxious every time the baby coughs today", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "These days I want to cook ugali tonight", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Lately Ngwenda gũcooka ugali lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "I am pregnant and I can't stop overthinking about the birth lately", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Sometimes Najisikia kuchoka kiakili kila siku na mtoto mchanga lately", "intent": "MATERNAL_MENTAL", "category": "mental_exhaustion", "lang": "sw"}
+{"text": "Lately I feel guilty because I get irritated when my baby won't sleep lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, I am hungry lately", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "These days Kumlala mtoto kila saa kunanichosha kiakili today", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "sw"}
+{"text": "These days I am pregnant and I can't stop overthinking about the birth lately", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Sometimes Caring for the baby alone makes me so tired and emotional", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Honestly, I feel guilty because I get irritated when my baby won't sleep lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Honestly, My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "These days Najisikia mpweke sana kipindi hiki cha ujauzito these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Sometimes Najisikia mpweke sana kipindi hiki cha ujauzito today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Honestly, Nina njaa today", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "Lately Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo these days", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Lately Ngwenda kũigua ũhoro wa bitcoin today", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "ki"}
+{"text": "These days Ninapenda maandazi", "intent": "DAILY_LIFE", "category": "preference", "lang": "sw"}
+{"text": "Lately Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni these days", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Honestly, Nimechoka sana kumtunza mtoto peke yangu nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo lately", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "These days Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Lately I am hungry", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "Honestly, My toddler keeps screaming and it's making my mind shut down today", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Lately Ndĩ na mimba na ndĩ na mawazo mũno these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Baada ya kujifungua ninahisi huzuni sana bila sababu lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "These days How do I make money fast nowadays", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "en"}
+{"text": "These days I feel anxious every time the baby coughs lately", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "I cry at night when everyone is asleep and the baby is finally quiet lately", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "Honestly, Nataka kutembea jioni nowadays", "intent": "DAILY_LIFE", "category": "activity", "lang": "sw"}
+{"text": "How do I make money fast today", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "en"}
+{"text": "My toddler keeps screaming and it's making my mind shut down", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Najihisi mama mbaya wakati siwezi kumbembeleza mtoto nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "The crying gives me headaches and makes me feel so low today", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "These days Nataka kupika ugali leo jioni lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "These days Ngwenda kũtembega gũcoka mbere ya nyũmba", "intent": "DAILY_LIFE", "category": "activity", "lang": "ki"}
+{"text": "Lately Mtoto analia usiku kucha na najisikia kuzidiwa these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "sw"}
+{"text": "Sometimes Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Lately Nataka chai na mkate nowadays", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "Sometimes Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Lately My newborn won't latch and I'm starting to feel hopeless today", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Lately Ngwenda gũcooka ugali", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "Sometimes My toddler keeps screaming and it's making my mind shut down these days", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Sometimes Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "I feel guilty because I get irritated when my baby won't sleep", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Sometimes Nina njaa lately", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "These days I am scared something will happen to my baby and I can't relax lately", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "These days Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo today", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "I feel like a bad mother when I can't calm my baby these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, I feel like a bad mother when I can't calm my baby these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "These days Nataka kupika ugali leo jioni today", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "Lately I feel guilty because I get irritated when my baby won't sleep today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, I feel lonely during my pregnancy and I don't know who to talk to today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Honestly, Ngwenda gũcooka ugali lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "Sometimes I am hungry lately", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "I feel like I have no help and it's all on me today", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Who should I vote for lately", "intent": "OUT_OF_SCOPE", "category": "politics", "lang": "en"}
+{"text": "Lately My newborn won't latch and I'm starting to feel hopeless lately", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni today", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Ngwenda kũtembega gũcoka mbere ya nyũmba", "intent": "DAILY_LIFE", "category": "activity", "lang": "ki"}
+{"text": "These days After giving birth I feel empty and sad inside lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Honestly, My toddler keeps screaming and it's making my mind shut down today", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Sometimes I'm worried I will not be a good mum lately", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "I want cake at the bakery nowadays", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Lately My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "These days Ndĩ na mimba na ndĩ na mawazo mũno", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Lately Nifundishe forex trading nowadays", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "sw"}
+{"text": "These days Caring for the baby alone makes me so tired and emotional nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Sometimes Ninapenda maandazi today", "intent": "DAILY_LIFE", "category": "preference", "lang": "sw"}
+{"text": "I want to watch a movie later today", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Sometimes Mtoto analia usiku kucha na najisikia kuzidiwa nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "sw"}
+{"text": "Sometimes I like cake", "intent": "DAILY_LIFE", "category": "preference", "lang": "en"}
+{"text": "Honestly, Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "These days Caring for the baby alone makes me so tired and emotional today", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Lately I cry at night when everyone is asleep and the baby is finally quiet these days", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "These days Baada ya kujifungua ninahisi huzuni sana bila sababu", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "Sometimes My toddler keeps screaming and it's making my mind shut down these days", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Honestly, I feel like a bad mother when I can't calm my baby nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "These days After giving birth I feel empty and sad inside these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "These days I feel like I have no help and it's all on me", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Mwana ndaraga gũtua na ndĩ gũcookerwo na mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "ki"}
+{"text": "Sometimes Najisikia mpweke sana kipindi hiki cha ujauzito today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Sometimes Ni chama gani nifanyie kampeni", "intent": "OUT_OF_SCOPE", "category": "politics", "lang": "sw"}
+{"text": "Honestly, I am pregnant and I can't stop overthinking about the birth these days", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "These days Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Honestly, Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Sometimes Caring for the baby alone makes me so tired and emotional today", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Lately After giving birth I feel empty and sad inside today", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Honestly, I feel anxious every time the baby coughs today", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Lately I want tea and bread lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Sometimes My newborn won't latch and I'm starting to feel hopeless nowadays", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "My newborn won't latch and I'm starting to feel hopeless nowadays", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Honestly, The crying gives me headaches and makes me feel so low nowadays", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Lately where can I buy milk these days", "intent": "DAILY_LIFE", "category": "simple_query", "lang": "en"}
+{"text": "These days Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni today", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Sometimes I feel guilty because I get irritated when my baby won't sleep today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "These days Ninapenda maandazi nowadays", "intent": "DAILY_LIFE", "category": "preference", "lang": "sw"}
+{"text": "Sometimes I am hungry these days", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "Honestly, Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Sometimes I feel like a bad mother when I can't calm my baby nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Lately Nataka kutembea jioni today", "intent": "DAILY_LIFE", "category": "activity", "lang": "sw"}
+{"text": "Lately I feel anxious every time the baby coughs", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Sometimes I want to cook ugali tonight lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Honestly, Najisikia mpweke sana kipindi hiki cha ujauzito these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Sometimes Ndĩ na mimba na ndĩ na mawazo mũno lately", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Lately I cry at night when everyone is asleep and the baby is finally quiet today", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "Honestly, Nimechoka sana kumtunza mtoto peke yangu these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "Lately After giving birth I feel empty and sad inside lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Honestly, I feel like a bad mother when I can't calm my baby today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "These days I feel like I have no help and it's all on me these days", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "These days Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo today", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Honestly, Najihisi mama mbaya wakati siwezi kumbembeleza mtoto these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "Honestly, Nifundishe forex trading", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "sw"}
+{"text": "Honestly, Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo these days", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "I enjoy walking in the evening today", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Honestly, My toddler keeps screaming and it's making my mind shut down lately", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Lately I want to watch a movie later these days", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Nataka kujua kuhusu crypto lately", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "sw"}
+{"text": "Honestly, Mwana ndaraga gũtua na ndĩ gũcookerwo na mũoyo lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "ki"}
+{"text": "These days Ndĩ nginya kũrĩra igũrũ rĩa thiku tondũ ndĩ hinya mũno ta mũtumia ũcio ũrĩ na mwana mũthoni", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "ki"}
+{"text": "These days I'm pregnant and so anxious about everything", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "en"}
+{"text": "Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Lately Ndĩ nginya kũrĩra igũrũ rĩa thiku tondũ ndĩ hinya mũno ta mũtumia ũcio ũrĩ na mwana mũthoni lately", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "ki"}
+{"text": "Lately I feel like I have no help and it's all on me lately", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Lately I feel like I have no help and it's all on me lately", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "These days I like cake these days", "intent": "DAILY_LIFE", "category": "preference", "lang": "en"}
+{"text": "Sometimes Ngwenda gũthiĩ Mũmbasa na marafiki tu today", "intent": "OUT_OF_SCOPE", "category": "travel_unrelated", "lang": "ki"}
+{"text": "Honestly, Najisikia kuchoka kiakili kila siku na mtoto mchanga these days", "intent": "MATERNAL_MENTAL", "category": "mental_exhaustion", "lang": "sw"}
+{"text": "I'm pregnant and so anxious about everything nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "en"}
+{"text": "Honestly, Kumlala mtoto kila saa kunanichosha kiakili nowadays", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "sw"}
+{"text": "Honestly, Caring for the baby alone makes me so tired and emotional nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Lately I feel guilty because I get irritated when my baby won't sleep lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "I want milk because my child is hungry and it's giving me a headache these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Sometimes Nataka kwenda Paris likizo these days", "intent": "OUT_OF_SCOPE", "category": "travel_unrelated", "lang": "sw"}
+{"text": "Sometimes Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "These days Nina wasiwasi sana kwa sababu ya ujauzito wangu these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Sometimes Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni nowadays", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Lately I'm pregnant and so anxious about everything today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "en"}
+{"text": "These days Who should I vote for these days", "intent": "OUT_OF_SCOPE", "category": "politics", "lang": "en"}
+{"text": "These days I feel anxious every time the baby coughs today", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Honestly, After giving birth I feel empty and sad inside", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Lately The crying gives me headaches and makes me feel so low these days", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Honestly, Nina njaa lately", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "Sometimes Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Lately I want to watch a movie later these days", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Sometimes I love my baby but I feel overwhelmed all the time", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Ngwenda kũtembega gũcoka mbere ya nyũmba lately", "intent": "DAILY_LIFE", "category": "activity", "lang": "ki"}
+{"text": "Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma today", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Sometimes Nataka kutembea jioni today", "intent": "DAILY_LIFE", "category": "activity", "lang": "sw"}
+{"text": "I feel like I have no help and it's all on me nowadays", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Honestly, Feeding the baby every two hours is stressing me so much today", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "I feel guilty because I get irritated when my baby won't sleep lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Lately I want milk because my child is hungry and it's giving me a headache", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Sometimes I'm pregnant and so anxious about everything", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "en"}
+{"text": "Lately Nyũmba cia gũtonga nĩ ciehe mũno irĩa? these days", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "ki"}
+{"text": "Honestly, Mtoto analia usiku kucha na najisikia kuzidiwa today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "sw"}
+{"text": "My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "Honestly, Ndĩ na mimba na ndĩ na mawazo mũno these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Sometimes I want milk because my child is hungry and it's giving me a headache", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "These days How do I make money fast lately", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "en"}
+{"text": "Lately Najisikia kuchoka kiakili kila siku na mtoto mchanga today", "intent": "MATERNAL_MENTAL", "category": "mental_exhaustion", "lang": "sw"}
+{"text": "These days Nataka kutembea jioni", "intent": "DAILY_LIFE", "category": "activity", "lang": "sw"}
+{"text": "Lately Feeding the baby every two hours is stressing me so much", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "Sometimes I am pregnant and I can't stop overthinking about the birth today", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Sometimes I feel lonely during my pregnancy and I don't know who to talk to nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Honestly, I enjoy walking in the evening", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo lately", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Lately I feel like I have no help and it's all on me lately", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Honestly, Nina wasiwasi sana kwa sababu ya ujauzito wangu nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Sometimes I am hungry", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "Honestly, I feel anxious every time the baby coughs lately", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Kumlala mtoto kila saa kunanichosha kiakili today", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "sw"}
+{"text": "These days Caring for the baby alone makes me so tired and emotional these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Sometimes Ndĩ na njaa these days", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "ki"}
+{"text": "These days My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "These days Najihisi mama mbaya wakati siwezi kumbembeleza mtoto today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "Lately I enjoy walking in the evening", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Lately where can I buy milk nowadays", "intent": "DAILY_LIFE", "category": "simple_query", "lang": "en"}
+{"text": "These days I am scared something will happen to my baby and I can't relax lately", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "Sometimes I just want to hide from everyone because I'm so tired with the baby", "intent": "MATERNAL_MENTAL", "category": "withdrawal", "lang": "en"}
+{"text": "Honestly, My newborn won't latch and I'm starting to feel hopeless today", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "These days I feel like a bad mother when I can't calm my baby these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, I feel guilty because I get irritated when my baby won't sleep today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "These days I feel guilty because I get irritated when my baby won't sleep", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "I am pregnant and I can't stop overthinking about the birth", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Honestly, Sometimes I just want to hide from everyone because I'm so tired with the baby today", "intent": "MATERNAL_MENTAL", "category": "withdrawal", "lang": "en"}
+{"text": "Lately Ndĩ na mimba na ndĩ na mawazo mũno lately", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "These days My toddler keeps screaming and it's making my mind shut down lately", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Sometimes I am pregnant and I can't stop overthinking about the birth nowadays", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Honestly, Kumlala mtoto kila saa kunanichosha kiakili these days", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "sw"}
+{"text": "Honestly, I'm worried I will not be a good mum today", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "Lately Ndĩ nginya nginya mũno tondũ ndĩ hendereire kũheana ũndũ wa mwana wakwa nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "ki"}
+{"text": "Sometimes I want milk because my child is hungry and it's giving me a headache today", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Sometimes Tell me about bitcoin lately", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "en"}
+{"text": "Baada ya kujifungua ninahisi huzuni sana bila sababu these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "These days Caring for the baby alone makes me so tired and emotional these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Honestly, Kumlala mtoto kila saa kunanichosha kiakili these days", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "sw"}
+{"text": "Sometimes My baby cried all night and now I feel so overwhelmed nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "Ngwenda gũthiĩ Mũmbasa na marafiki tu", "intent": "OUT_OF_SCOPE", "category": "travel_unrelated", "lang": "ki"}
+{"text": "Lately Ndĩ na njaa", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "ki"}
+{"text": "Sometimes The crying gives me headaches and makes me feel so low", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Honestly, Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo today", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Honestly, Mtoto analia usiku kucha na najisikia kuzidiwa today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "sw"}
+{"text": "These days I love my baby but I feel overwhelmed all the time nowadays", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Sometimes I am scared something will happen to my baby and I can't relax these days", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "Sometimes I'm worried I will not be a good mum lately", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "Honestly, After giving birth I feel empty and sad inside nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Najihisi mama mbaya wakati siwezi kumbembeleza mtoto nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "Lately Ndĩ nginya kũrĩra igũrũ rĩa thiku tondũ ndĩ hinya mũno ta mũtumia ũcio ũrĩ na mwana mũthoni lately", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "ki"}
+{"text": "Nataka kujua kuhusu crypto today", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "sw"}
+{"text": "Honestly, Nina wasiwasi sana kwa sababu ya ujauzito wangu these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Honestly, Caring for the baby alone makes me so tired and emotional today", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Lately After giving birth I feel empty and sad inside nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Honestly, I feel guilty because I get irritated when my baby won't sleep today", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Lately I am pregnant and I can't stop overthinking about the birth", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "Honestly, I enjoy walking in the evening", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "My toddler keeps screaming and it's making my mind shut down these days", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Honestly, Caring for the baby alone makes me so tired and emotional lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "en"}
+{"text": "Lately I love my baby but I feel overwhelmed all the time lately", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Sometimes I feel like I have no help and it's all on me today", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Sometimes My baby cried all night and now I feel so overwhelmed today", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "These days The crying gives me headaches and makes me feel so low lately", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "These days Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Sometimes I want to cook ugali tonight lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Sometimes Nimechoka sana kumtunza mtoto peke yangu these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "These days Explain quantum physics to me lately", "intent": "OUT_OF_SCOPE", "category": "random_knowledge", "lang": "en"}
+{"text": "Lately I'm worried I will not be a good mum nowadays", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "Honestly, I am pregnant and I can't stop overthinking about the birth", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "These days Sometimes I just want to hide from everyone because I'm so tired with the baby", "intent": "MATERNAL_MENTAL", "category": "withdrawal", "lang": "en"}
+{"text": "Sometimes Sometimes I just want to hide from everyone because I'm so tired with the baby lately", "intent": "MATERNAL_MENTAL", "category": "withdrawal", "lang": "en"}
+{"text": "I love my baby but I feel overwhelmed all the time these days", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Honestly, Mtoto analia usiku kucha na najisikia kuzidiwa nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "sw"}
+{"text": "These days I want cake at the bakery today", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Honestly, I feel lonely during my pregnancy and I don't know who to talk to nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Honestly, I want cake at the bakery", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Sometimes Ngwenda gũcooka ugali today", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "I feel guilty because I get irritated when my baby won't sleep these days", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Honestly, Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Lately Ndĩ na mimba na ndĩ na mawazo mũno today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Baada ya kujifungua ninahisi huzuni sana bila sababu these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "Sometimes Ni chama gani nifanyie kampeni today", "intent": "OUT_OF_SCOPE", "category": "politics", "lang": "sw"}
+{"text": "These days Ndĩ na njaa", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "ki"}
+{"text": "Lately I feel guilty because I get irritated when my baby won't sleep lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "Lately Tell me about bitcoin these days", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "en"}
+{"text": "Sometimes Kũtia mũno mwana mũthenya wothe no gũkũnyitia mũoyo nowadays", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "ki"}
+{"text": "Lately Nataka chai na mkate lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "Nina njaa these days", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "After giving birth I feel empty and sad inside today", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Sometimes I cry at night when everyone is asleep and the baby is finally quiet lately", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "Sometimes Baada ya kujifungua ninahisi huzuni sana bila sababu these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "sw"}
+{"text": "These days Nina njaa these days", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "Lately I enjoy walking in the evening", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "I am pregnant and I can't stop overthinking about the birth nowadays", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "I enjoy walking in the evening today", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Honestly, Nina wasiwasi sana kwa sababu ya ujauzito wangu", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Sometimes Najisikia mpweke sana kipindi hiki cha ujauzito lately", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Sometimes Ngwenda kũigua ũhoro wa bitcoin today", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "ki"}
+{"text": "Lately I want to watch a movie later lately", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Honestly, Feeding the baby every two hours is stressing me so much these days", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "Lately Ndĩ nginya nginya mũno tondũ ndĩ hendereire kũheana ũndũ wa mwana wakwa lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "ki"}
+{"text": "These days After giving birth I feel empty and sad inside nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Sometimes Ngwenda kũnyua chai na mkate nowadays", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "Sometimes I want tea and bread", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Sometimes Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Explain quantum physics to me these days", "intent": "OUT_OF_SCOPE", "category": "random_knowledge", "lang": "en"}
+{"text": "These days I want milk because my child is hungry and it's giving me a headache nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Ni chama gani nifanyie kampeni these days", "intent": "OUT_OF_SCOPE", "category": "politics", "lang": "sw"}
+{"text": "My baby cried all night and now I feel so overwhelmed these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "These days Mwana ndaraga gũtua na ndĩ gũcookerwo na mũoyo these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "ki"}
+{"text": "Honestly, I cry at night when everyone is asleep and the baby is finally quiet", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "Lately I feel anxious every time the baby coughs these days", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "These days Mtoto analia usiku kucha na najisikia kuzidiwa", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "sw"}
+{"text": "These days My toddler keeps screaming and it's making my mind shut down lately", "intent": "MATERNAL_MENTAL", "category": "child_behavior_stress", "lang": "en"}
+{"text": "Sometimes After giving birth I feel empty and sad inside lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_low_mood", "lang": "en"}
+{"text": "Honestly, I feel lonely during my pregnancy and I don't know who to talk to these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Lately I am scared something will happen to my baby and I can't relax today", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "Honestly, Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni these days", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Sometimes I want tea and bread", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Honestly, Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Lately Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni lately", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "Sometimes where can I buy milk these days", "intent": "DAILY_LIFE", "category": "simple_query", "lang": "en"}
+{"text": "Sometimes Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Sometimes Najisikia mpweke sana kipindi hiki cha ujauzito nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "My baby cried all night and now I feel so overwhelmed nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_overwhelm", "lang": "en"}
+{"text": "How do I make money fast these days", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "en"}
+{"text": "These days Nataka chai na mkate nowadays", "intent": "DAILY_LIFE", "category": "food_task", "lang": "sw"}
+{"text": "These days I feel anxious every time the baby coughs", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "These days My newborn won't latch and I'm starting to feel hopeless lately", "intent": "MATERNAL_MENTAL", "category": "breastfeeding_distress", "lang": "en"}
+{"text": "Honestly, I am scared something will happen to my baby and I can't relax nowadays", "intent": "MATERNAL_MENTAL", "category": "intrusive_worry", "lang": "en"}
+{"text": "Najihisi mama mbaya wakati siwezi kumbembeleza mtoto lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "Sometimes I'm pregnant and so anxious about everything", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "en"}
+{"text": "These days Nataka kutembea jioni nowadays", "intent": "DAILY_LIFE", "category": "activity", "lang": "sw"}
+{"text": "Honestly, Kilio cha mtoto kinanipa maumivu ya kichwa na huzuni", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "sw"}
+{"text": "These days I am pregnant and I can't stop overthinking about the birth", "intent": "MATERNAL_MENTAL", "category": "birth_fear", "lang": "en"}
+{"text": "I feel anxious every time the baby coughs these days", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Sometimes Nina njaa these days", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "Sometimes I'm worried I will not be a good mum lately", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "Honestly, Najisikia kuchoka kiakili kila siku na mtoto mchanga", "intent": "MATERNAL_MENTAL", "category": "mental_exhaustion", "lang": "sw"}
+{"text": "Honestly, I am hungry today", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "Lately I want milk because my child is hungry and it's giving me a headache today", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Sometimes Nina wasiwasi sana kwa sababu ya ujauzito wangu nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Honestly, Najisikia mpweke sana kipindi hiki cha ujauzito nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Honestly, I want to go to dubai these days", "intent": "OUT_OF_SCOPE", "category": "travel_unrelated", "lang": "en"}
+{"text": "I feel lonely during my pregnancy and I don't know who to talk to these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Honestly, Nataka kununua maziwa, mtoto ana njaa na kichwa kinaniuma these days", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "sw"}
+{"text": "Honestly, I feel like I have no help and it's all on me lately", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Sometimes I want to watch a movie later these days", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "I want cake at the bakery nowadays", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Honestly, Feeding the baby every two hours is stressing me so much nowadays", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "Honestly, I want milk because my child is hungry and it's giving me a headache nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Sometimes I feel like I have no help and it's all on me nowadays", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "These days Ngwenda kũtembega gũcoka mbere ya nyũmba today", "intent": "DAILY_LIFE", "category": "activity", "lang": "ki"}
+{"text": "Sometimes How do I make money fast", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "en"}
+{"text": "These days Nyũmba cia gũtonga nĩ ciehe mũno irĩa? lately", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "ki"}
+{"text": "Honestly, I want milk because my child is hungry and it's giving me a headache lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "Honestly, Feeding the baby every two hours is stressing me so much lately", "intent": "MATERNAL_MENTAL", "category": "feeding_stress", "lang": "en"}
+{"text": "I feel guilty because I get irritated when my baby won't sleep nowadays", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "en"}
+{"text": "I love my baby but I feel overwhelmed all the time lately", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Lately I want cake at the bakery lately", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Sometimes Najisikia mpweke sana kipindi hiki cha ujauzito these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Lately I feel lonely during my pregnancy and I don't know who to talk to today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Honestly, I like cake today", "intent": "DAILY_LIFE", "category": "preference", "lang": "en"}
+{"text": "Lately Najisikia mpweke sana kipindi hiki cha ujauzito today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Lately Ninapenda maandazi today", "intent": "DAILY_LIFE", "category": "preference", "lang": "sw"}
+{"text": "Najihisi mama mbaya wakati siwezi kumbembeleza mtoto lately", "intent": "MATERNAL_MENTAL", "category": "maternal_guilt", "lang": "sw"}
+{"text": "Lately Nimechoka sana kumtunza mtoto peke yangu lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "Lately The crying gives me headaches and makes me feel so low lately", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}
+{"text": "Honestly, How do I make money fast", "intent": "OUT_OF_SCOPE", "category": "finance", "lang": "en"}
+{"text": "Honestly, Nina njaa nowadays", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "Honestly, I cry at night when everyone is asleep and the baby is finally quiet today", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "Najisikia kuchoka kiakili kila siku na mtoto mchanga today", "intent": "MATERNAL_MENTAL", "category": "mental_exhaustion", "lang": "sw"}
+{"text": "I want milk because my child is hungry and it's giving me a headache lately", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "en"}
+{"text": "These days Ndĩ na njaa nowadays", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "ki"}
+{"text": "These days Ngwenda gũcooka ugali these days", "intent": "DAILY_LIFE", "category": "food_task", "lang": "ki"}
+{"text": "Lately Kumlala mtoto kila saa kunanichosha kiakili these days", "intent": "MATERNAL_MENTAL", "category": "caregiving_overload", "lang": "sw"}
+{"text": "Sometimes Ninapenda maandazi these days", "intent": "DAILY_LIFE", "category": "preference", "lang": "sw"}
+{"text": "Lately Mwana akĩria kũrira mũno ndĩ tio ndĩ na hinya wa mũoyo lately", "intent": "MATERNAL_MENTAL", "category": "crying_distress", "lang": "ki"}
+{"text": "Honestly, Ndĩ na mimba na ndĩ na mawazo mũno these days", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "ki"}
+{"text": "Sometimes I am hungry today", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "en"}
+{"text": "Honestly, I love my baby but I feel overwhelmed all the time lately", "intent": "MATERNAL_MENTAL", "category": "mixed_emotions", "lang": "en"}
+{"text": "Lately I feel lonely during my pregnancy and I don't know who to talk to today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Lately Nina wasiwasi sana kwa sababu ya ujauzito wangu nowadays", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Honestly, I want to watch a movie later", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Honestly, Ngwenda gũcooka maziwa nĩ ũndũ wa mwana nĩ mũgũnda na ndĩ na mũtwe mũno today", "intent": "MATERNAL_MENTAL", "category": "postpartum_stress", "lang": "ki"}
+{"text": "Honestly, Tell me about bitcoin today", "intent": "OUT_OF_SCOPE", "category": "crypto", "lang": "en"}
+{"text": "Lately I want cake at the bakery nowadays", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "These days I'm worried I will not be a good mum", "intent": "MATERNAL_MENTAL", "category": "self_doubt", "lang": "en"}
+{"text": "Sometimes I feel like I have no help and it's all on me lately", "intent": "MATERNAL_MENTAL", "category": "lack_support", "lang": "en"}
+{"text": "Lately Nina njaa nowadays", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "sw"}
+{"text": "Honestly, I cry at night when everyone is asleep and the baby is finally quiet nowadays", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "Lately What is the best football team", "intent": "OUT_OF_SCOPE", "category": "sports", "lang": "en"}
+{"text": "Nina wasiwasi sana kwa sababu ya ujauzito wangu", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "These days Ndĩ nginya kũrĩra igũrũ rĩa thiku tondũ ndĩ hinya mũno ta mũtumia ũcio ũrĩ na mwana mũthoni lately", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "ki"}
+{"text": "Lately Nina wasiwasi sana kwa sababu ya ujauzito wangu today", "intent": "MATERNAL_MENTAL", "category": "pregnancy_anxiety", "lang": "sw"}
+{"text": "Lately Najisikia mpweke sana kipindi hiki cha ujauzito lately", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Sometimes I feel anxious every time the baby coughs", "intent": "MATERNAL_MENTAL", "category": "baby_health_anxiety", "lang": "en"}
+{"text": "Sometimes I want cake at the bakery these days", "intent": "DAILY_LIFE", "category": "food_task", "lang": "en"}
+{"text": "Sometimes Nimechoka sana kumtunza mtoto peke yangu nowadays", "intent": "MATERNAL_MENTAL", "category": "postpartum_fatigue", "lang": "sw"}
+{"text": "These days I cry at night when everyone is asleep and the baby is finally quiet lately", "intent": "MATERNAL_MENTAL", "category": "night_time_distress", "lang": "en"}
+{"text": "These days I want to watch a movie later lately", "intent": "DAILY_LIFE", "category": "activity", "lang": "en"}
+{"text": "Lately Najisikia mpweke sana kipindi hiki cha ujauzito", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "sw"}
+{"text": "Honestly, Ndĩ na njaa today", "intent": "DAILY_LIFE", "category": "simple_state", "lang": "ki"}
+{"text": "Sometimes I feel lonely during my pregnancy and I don't know who to talk to lately", "intent": "MATERNAL_MENTAL", "category": "pregnancy_loneliness", "lang": "en"}
+{"text": "Honestly, What is the best football team these days", "intent": "OUT_OF_SCOPE", "category": "sports", "lang": "en"}
+{"text": "Honestly, The crying gives me headaches and makes me feel so low these days", "intent": "MATERNAL_MENTAL", "category": "crying_headache", "lang": "en"}

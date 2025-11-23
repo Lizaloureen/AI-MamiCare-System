@@ -1,0 +1,252 @@
+# OUT-OF-SCOPE FILTER - VISUAL FLOW DIAGRAM
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                      USER SENDS MESSAGE                         │
+│         "I want to travel with my newborn after c-section"      │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│                 CHAT SERVICE ENTRY POINT                        │
+│         generate_chat_response() / process_chat_message()       │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│              STEP 0: TRANSLATION (if needed)                    │
+│         Swahili/Kikuyu → English for processing                 │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│      ⚡ STEP 1: OUT-OF-SCOPE FILTER (< 1ms) ⚡                  │
+│              is_out_of_scope(user_message)                      │
+└─────────────────────┬───────────────────────────────────────────┘
+                      │
+         ┌────────────┴────────────┐
+         │                         │
+         ▼                         ▼
+    ┌────────┐              ┌──────────┐
+    │  TRUE  │              │  FALSE   │
+    │ BLOCK  │              │  ALLOW   │
+    └───┬────┘              └────┬─────┘
+        │                        │
+        ▼                        ▼
+┌───────────────────┐   ┌────────────────────┐
+│ OUT-OF-SCOPE      │   │ CONTINUE TO        │
+│ DETECTED          │   │ NORMAL PIPELINE    │
+└───────┬───────────┘   └────────┬───────────┘
+        │                        │
+        ▼                        ▼
+┌───────────────────┐   ┌────────────────────┐
+│ Return warm       │   │ Step 2: Context    │
+│ redirect message: │   │    Classification  │
+│                   │   │ Step 3: NLP        │
+│ "Thanks for your  │   │    Analysis        │
+│ message. I focus  │   │ Step 4: RAG        │
+│ on pregnancy..."  │   │    Search          │
+└───────────────────┘   └────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+  OUT-OF-SCOPE DETECTION LOGIC
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│                     is_out_of_scope(text)                       │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP A: Check for MATERNAL CONTEXT keywords                    │
+│   - pregnancy, pregnant, postpartum, baby, newborn             │
+│   - bleeding, stitches, c-section, breastfeeding               │
+│   - clinic, midwife, doctor, symptoms                          │
+│   - emotional terms: depressed, anxious, stressed              │
+│   (70+ keywords total)                                          │
+└────────────────────┬────────────────────────────────────────────┘
+                     │
+        ┌────────────┴────────────┐
+        │                         │
+        ▼                         ▼
+   ┌─────────┐             ┌──────────┐
+   │  FOUND  │             │ NOT FOUND│
+   └────┬────┘             └────┬─────┘
+        │                       │
+        ▼                       ▼
+  ┌───────────┐          ┌─────────────────┐
+  │ Return    │          │ STEP B: Check   │
+  │ FALSE     │          │ for OUT-OF-SCOPE│
+  │ (ALLOW)   │          │ keywords        │
+  │           │          └───────┬─────────┘
+  │ "Maternal │                  │
+  │ context   │                  ▼
+  │ detected" │          ┌─────────────────┐
+  └───────────┘          │ - crypto, forex │
+                         │ - poker, casino │
+                         │ - stealing, hack│
+                         │ - voting, senator│
+                         │ - minecraft, etc│
+                         │ (200+ keywords) │
+                         └────────┬────────┘
+                                  │
+                     ┌────────────┴────────────┐
+                     │                         │
+                     ▼                         ▼
+                ┌─────────┐             ┌──────────┐
+                │  FOUND  │             │ NOT FOUND│
+                └────┬────┘             └────┬─────┘
+                     │                       │
+                     ▼                       ▼
+              ┌────────────┐          ┌───────────┐
+              │ Return     │          │ Return    │
+              │ TRUE       │          │ FALSE     │
+              │ (BLOCK)    │          │ (ALLOW)   │
+              │            │          │           │
+              │ "Out-of-   │          │ "Generic  │
+              │ scope word"│          │ message"  │
+              └────────────┘          └───────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+  EXAMPLE SCENARIOS
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│ SCENARIO 1: "How do I hack wifi?"                              │
+├─────────────────────────────────────────────────────────────────┤
+│ Step A: Check maternal keywords → None found                   │
+│ Step B: Check out-of-scope → "hack" found                      │
+│ Result: 🚫 BLOCKED                                              │
+│ Response: "Thanks for your message. I focus on pregnancy..."   │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ SCENARIO 2: "I went swimming and my stitches hurt"            │
+├─────────────────────────────────────────────────────────────────┤
+│ Step A: Check maternal keywords → "stitches" found             │
+│ Result: ✅ ALLOWED (maternal context overrides)                │
+│ Continue: → Context Classification → NLP → RAG                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ SCENARIO 3: "My bakery job is hard postpartum"                │
+├─────────────────────────────────────────────────────────────────┤
+│ Step A: Check maternal keywords → "postpartum" found           │
+│ Result: ✅ ALLOWED (maternal context overrides)                │
+│ Continue: → Context Classification → NLP → RAG                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ SCENARIO 4: "I'm bleeding heavily after delivery"             │
+├─────────────────────────────────────────────────────────────────┤
+│ Step A: Check maternal keywords → "bleeding", "delivery" found │
+│ Result: ✅ ALLOWED (pure maternal health)                      │
+│ Continue: → Context Classification → NLP → RAG                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ SCENARIO 5: "Teach me crypto arbitrage"                       │
+├─────────────────────────────────────────────────────────────────┤
+│ Step A: Check maternal keywords → None found                   │
+│ Step B: Check out-of-scope → "crypto", "arbitrage" found       │
+│ Result: 🚫 BLOCKED                                              │
+│ Response: "Thanks for your message. I focus on pregnancy..."   │
+└─────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+  INTEGRATION TIMELINE
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│                   REQUEST ARRIVES (t=0ms)                       │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│             Translation (if needed) (t=50-100ms)                │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│      ⚡ OUT-OF-SCOPE FILTER (t=<1ms) ⚡                         │
+│                                                                 │
+│ IF BLOCKED:                                                     │
+│   └─> Return response immediately (t=51-101ms total)           │
+│                                                                 │
+│ IF ALLOWED:                                                     │
+│   └─> Continue to expensive operations below                   │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│           Context Classification (t=100-200ms)                  │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│              NLP Analysis (t=200-400ms)                         │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│           RAG Knowledge Search (t=300-800ms)                    │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│          Response Translation (if needed) (t=50-100ms)          │
+└────────────────────────┬────────────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────────────┐
+│             RESPONSE SENT (t=700-1500ms total)                  │
+└─────────────────────────────────────────────────────────────────┘
+
+💡 KEY BENEFIT: Out-of-scope messages return in ~100ms instead of ~1000ms
+   Saves: 90% latency, 100% NLP cost, 100% RAG compute
+
+
+═══════════════════════════════════════════════════════════════════
+  KEYWORD CATEGORIES BREAKDOWN
+═══════════════════════════════════════════════════════════════════
+
+OUT-OF-SCOPE WORDS (200+):
+├─ 🏀 Sports & Athletics (20)
+│  └─ basketball, football, swimming, triathlon, etc.
+├─ ✈️  Travel & Adventure (15)
+│  └─ bungee jumping, scuba diving, backpacking, etc.
+├─ 🍕 Food & Hospitality (15)
+│  └─ bakery, bartending, catering, pizza delivery, etc.
+├─ 💰 Finance & Investment (25)
+│  └─ crypto, forex, stocks, arbitrage, hedge fund, etc.
+├─ 🚔 Crime & Illegal (20)
+│  └─ stealing, hacking, fraud, smuggling, etc.
+├─ 🗳️  Politics & Governance (15)
+│  └─ voting, election, senator, parliament, etc.
+├─ 🎮 Gaming & Entertainment (20)
+│  └─ minecraft, fortnite, poker, casino, etc.
+├─ 🤖 Engineering & Tech (15)
+│  └─ quantum computing, robotics, blockchain, etc.
+├─ 🐕 Pets & Animals (10)
+│  └─ dog grooming, cat café, horse racing, etc.
+└─ + 10 more categories...
+
+MATERNAL CONTEXT KEYWORDS (70+):
+├─ 🤰 Pregnancy Terms (10)
+│  └─ pregnancy, pregnant, trimester, contractions, etc.
+├─ 👶 Postpartum Terms (10)
+│  └─ postpartum, c-section, stitches, recovery, etc.
+├─ 👼 Baby & Childcare (10)
+│  └─ baby, newborn, breastfeeding, crying, etc.
+├─ 🩺 Physical Symptoms (15)
+│  └─ bleeding, pain, fever, headache, fatigue, etc.
+├─ 🏥 Medical & Care (10)
+│  └─ midwife, doctor, clinic, hospital, etc.
+├─ 💭 Emotional Health (10)
+│  └─ depression, anxiety, stressed, overwhelmed, etc.
+└─ 👨‍👩‍👧 Relationships (8)
+   └─ partner, family, mother, support system, etc.
+```

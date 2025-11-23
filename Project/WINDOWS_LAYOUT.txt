@@ -1,0 +1,211 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                    MamiCare Development Environment                          ║
+║                         3-Window Setup Layout                                 ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          LAUNCHER WINDOW                                    │
+│                         (start-dev.bat)                                     │
+│                                                                             │
+│  🚀 Starting MamiCare Development Environment...                           │
+│                                                                             │
+│  📦 Window 1: MongoDB + Backend                                            │
+│     - MongoDB will start on port 27017                                     │
+│     - Backend will start on port 8000                                      │
+│                                                                             │
+│  ⚛️  Window 2: React Frontend                                              │
+│     - Frontend will start on port 5173                                     │
+│                                                                             │
+│  ✅ All services are starting!                                             │
+│                                                                             │
+│  📍 Service URLs:                                                           │
+│     MongoDB:  mongodb://localhost:27017                                    │
+│     Backend:  http://localhost:8000                                        │
+│     API Docs: http://localhost:8000/docs                                   │
+│     Frontend: http://localhost:5173                                        │
+│                                                                             │
+│  Press any key to exit this launcher...                                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    ↓
+                    ┌───────────────┴───────────────┐
+                    │                               │
+                    ↓                               ↓
+
+┌─────────────────────────────────────┐   ┌─────────────────────────────────────┐
+│   WINDOW 1: MongoDB + Backend       │   │   WINDOW 2: React Frontend          │
+│   (start-backend.ps1)               │   │   (start-frontend.ps1)              │
+├─────────────────────────────────────┤   ├─────────────────────────────────────┤
+│                                     │   │                                     │
+│ ═══════════════════════════════════ │   │ ═══════════════════════════════════ │
+│   MongoDB + FastAPI Backend         │   │   React Frontend (Vite)             │
+│ ═══════════════════════════════════ │   │ ═══════════════════════════════════ │
+│                                     │   │                                     │
+│ 🍃 Starting MongoDB...              │   │ ⚛️  Starting React Frontend...      │
+│ ✓ MongoDB started (Job ID: 1)      │   │    Directory: Project\client        │
+│   Connection: mongodb://localhost:  │   │                                     │
+│   27017                             │   │ 📦 Installing dependencies...       │
+│                                     │   │                                     │
+│ 🐍 Starting FastAPI Backend...     │   │ 🚀 Starting Vite dev server...     │
+│    Activating virtual environment...│   │    Frontend URL: http://localhost:  │
+│    Starting uvicorn server...      │   │    5173                             │
+│    Backend URL: http://localhost:   │   │                                     │
+│    8000                             │   │ ═══════════════════════════════════ │
+│    API Docs: http://localhost:8000/ │   │                                     │
+│    docs                             │   │   VITE v4.x.x  ready in 234 ms     │
+│                                     │   │                                     │
+│ ═══════════════════════════════════ │   │   ➜  Local:   http://localhost:     │
+│                                     │   │      5173/                          │
+│ INFO: Uvicorn running on http://    │   │   ➜  Network: http://192.168.1.x:   │
+│       0.0.0.0:8000                  │   │      5173/                          │
+│ INFO: Application startup complete. │   │   ➜  press h to show help           │
+│                                     │   │                                     │
+│ [Backend logs appear here...]       │   │ [Frontend logs appear here...]      │
+│                                     │   │                                     │
+│ - GET /api/chat/sessions            │   │ 10:30:15 AM [vite] page reload      │
+│ - POST /api/chat/ask                │   │ 10:30:16 AM [vite] hmr update       │
+│ - GET /api/health                   │   │                                     │
+│                                     │   │                                     │
+└─────────────────────────────────────┘   └─────────────────────────────────────┘
+           ↓                                           ↓
+           │                                           │
+           └───────────────┬───────────────────────────┘
+                           ↓
+
+                    ┌──────────────────────────────┐
+                    │      YOUR BROWSER            │
+                    │  http://localhost:5173       │
+                    ├──────────────────────────────┤
+                    │                              │
+                    │  ┌────────────────────────┐  │
+                    │  │   MamiCare App         │  │
+                    │  │                        │  │
+                    │  │  [Session List]        │  │
+                    │  │  ┌──────────────────┐  │  │
+                    │  │  │ Chat Window      │  │  │
+                    │  │  │                  │  │  │
+                    │  │  │ User: Hi         │  │  │
+                    │  │  │ Bot: Hello!      │  │  │
+                    │  │  └──────────────────┘  │  │
+                    │  │                        │  │
+                    │  │  [Conversation         │  │
+                    │  │   Insights]            │  │
+                    │  └────────────────────────┘  │
+                    │                              │
+                    └──────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                              DATA FLOW                                        ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+  Browser (Port 5173)
+       ↓
+       │ HTTP Request: POST /api/chat/ask
+       ↓
+  Frontend (React + Vite)
+       ↓
+       │ Fetch API call
+       ↓
+  Backend (FastAPI - Port 8000)
+       ↓
+       │ Process message
+       │ - Context classification
+       │ - NLP analysis
+       │ - RAG retrieval
+       │ - Risk assessment
+       ↓
+  MongoDB (Port 27017)
+       ↓
+       │ Save to chat_sessions collection
+       ↓
+  Backend Response
+       ↓
+       │ JSON: { bot_reply, risk_level, session_id, ... }
+       ↓
+  Frontend Updates
+       ↓
+       │ - Display message
+       │ - Update insights
+       │ - Update session list
+       ↓
+  Browser Display
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                           PORT ASSIGNMENTS                                    ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+  27017  →  MongoDB Database
+  8000   →  FastAPI Backend (+ API Docs at /docs)
+  5173   →  React Frontend (Vite Dev Server)
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         KEYBOARD SHORTCUTS                                    ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+  In Any Window:
+    Ctrl+C        →  Stop that service
+    Close Window  →  Stop that service
+
+  In Browser:
+    Ctrl+Shift+R  →  Hard refresh (clear cache)
+    F12           →  Open DevTools
+    Ctrl+Shift+I  →  Open DevTools
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         STOPPING SERVICES                                     ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+  Option 1: Close each window manually
+  Option 2: Run stop-dev.ps1
+  Option 3: Press Ctrl+C in each window
+
+  Note: Closing Window 1 automatically stops MongoDB
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         TROUBLESHOOTING                                       ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+  Service Won't Start?
+    1. Check if port is already in use
+    2. Run stop-dev.ps1 to kill existing processes
+    3. Check prerequisites with check-setup.ps1
+
+  Can't Connect?
+    1. Verify all windows show "running" status
+    2. Check firewall isn't blocking ports
+    3. Try http://127.0.0.1:5173 instead of localhost
+
+  Database Issues?
+    1. Delete data/db folder to reset
+    2. Check MongoDB logs in Window 1
+    3. Verify MongoDB is running: mongosh mongodb://localhost:27017
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         FILE STRUCTURE                                        ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+  Project/
+  ├── start-dev.bat           ← Double-click to start everything
+  ├── start-dev.ps1           ← PowerShell version
+  ├── start-backend.ps1       ← Backend + MongoDB only
+  ├── start-frontend.ps1      ← Frontend only
+  ├── stop-dev.ps1            ← Stop all services
+  ├── check-setup.ps1         ← Verify prerequisites
+  ├── README_STARTUP.md       ← Quick start guide
+  ├── STARTUP_GUIDE.md        ← Detailed documentation
+  ├── WINDOWS_LAYOUT.txt      ← This file
+  │
+  ├── backend/                ← FastAPI backend
+  │   ├── app/
+  │   ├── requirements.txt
+  │   └── .venv/
+  │
+  ├── Project/client/         ← React frontend
+  │   ├── src/
+  │   ├── package.json
+  │   └── node_modules/
+  │
+  └── data/db/                ← MongoDB data (auto-created)
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                    HAPPY CODING! 🎉                                           ║
+╚═══════════════════════════════════════════════════════════════════════════════╝

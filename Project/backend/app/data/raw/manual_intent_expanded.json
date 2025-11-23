@@ -1,0 +1,110 @@
+[
+  {
+    "text": "My blood pressure keeps rising in the evenings; should I call my doctor tonight?",
+    "intent": "seeking_medical_support"
+  },
+  {
+    "text": "The clinic said to monitor my headaches, but they feel worse today; how soon should I be seen?",
+    "intent": "seeking_medical_support"
+  },
+  {
+    "text": "Ninahitaji kuongea na daktari kuhusu maumivu ya tumbo yanayorudia kila usiku, nifanyeje sasa?",
+    "intent": "seeking_medical_support"
+  },
+  {
+    "text": "Ndiri na huria ya mwiri na ndigithia wendo wa kuona daktari witu, ndirwo wothe?",
+    "intent": "seeking_medical_support"
+  },
+  {
+    "text": "My stitches feel hot and swollen; can you guide me on urgent warning signs?",
+    "intent": "seeking_medical_support"
+  },
+  {
+    "text": "The baby blues feel like more than sadness; should I ask my provider for medication?",
+    "intent": "seeking_medical_support"
+  },
+  {
+    "text": "My back spasms every time I breastfeed; what gentle stretches can help right now?",
+    "intent": "coping_physical_discomfort"
+  },
+  {
+    "text": "Napata kizunguzungu nikisimama ghafla, naomba ushauri wa kujituliza mara moja.",
+    "intent": "coping_physical_discomfort"
+  },
+  {
+    "text": "Ndina magu ma thumbu na njuga kuheana meci iria ningi kurorera mwana wakwa.",
+    "intent": "coping_physical_discomfort"
+  },
+  {
+    "text": "My wrists ache from holding the baby; how can I support them while still cuddling?",
+    "intent": "coping_physical_discomfort"
+  },
+  {
+    "text": "I wake with nausea before sunrise; can we plan a soothing morning routine?",
+    "intent": "coping_physical_discomfort"
+  },
+  {
+    "text": "Stretching eases my headaches for a moment; what else can I pair with deep breathing?",
+    "intent": "coping_physical_discomfort"
+  },
+  {
+    "text": "My partner thinks I am overreacting; how do I explain the mental load I am carrying?",
+    "intent": "managing_relationships"
+  },
+  {
+    "text": "Najisikia kutengwa na marafiki, naomba njia ya kuwaomba msaada bila kuona aibu.",
+    "intent": "managing_relationships"
+  },
+  {
+    "text": "Ndikwenda kugweta andu a mucii makonie gukuheana guthondeka ita cia mwana.",
+    "intent": "managing_relationships"
+  },
+  {
+    "text": "I want a calm script to talk with my mother about respecting the baby routine.",
+    "intent": "managing_relationships"
+  },
+  {
+    "text": "My partner and I argue every night about night feeds; how do we share tasks fairly?",
+    "intent": "managing_relationships"
+  },
+  {
+    "text": "I am craving a simple self-care plan that fits between feeds and naps; where do I start?",
+    "intent": "planning_self_care"
+  },
+  {
+    "text": "Naomba orodha ya mbinu rahisi za kujihudumia wiki hii bila kuhitaji pesa nyingi.",
+    "intent": "planning_self_care"
+  },
+  {
+    "text": "Ndikaria meci mitano ya kugitungata niguo ndirangarirwo ni roho ya uheani.",
+    "intent": "planning_self_care"
+  },
+  {
+    "text": "What three-minute reset can I use when the house gets chaotic?",
+    "intent": "planning_self_care"
+  },
+  {
+    "text": "I want to schedule rest, meals, and a short walk; can you help me plot it out?",
+    "intent": "planning_self_care"
+  },
+  {
+    "text": "Who in the community offers mother-baby circles I can join this month?",
+    "intent": "seeking_community_support"
+  },
+  {
+    "text": "Ninatafuta vikundi vya akina mama mtandaoni vinavyosaidia bila kunihukumu.",
+    "intent": "seeking_community_support"
+  },
+  {
+    "text": "Ndina njira iria ingathie nduthondeke andu a kanitha makonie kuhingia.",
+    "intent": "seeking_community_support"
+  },
+  {
+    "text": "Are there hotlines or doulas near me who support postpartum anxiety?",
+    "intent": "seeking_community_support"
+  },
+  {
+    "text": "My neighbor offered help; how do I clearly ask for what would actually lighten my load?",
+    "intent": "seeking_community_support"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "text": "Nataka kujiua kwa sababu nahisi sina tumaini lolote tena.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Niko na mawazo ya kujidhuru lakini ninajaribu kupata msaada sasa hivi.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndina wendo wa kwihuta no ndinginya gũtiga mwana wakwa. Ndũhinga mwandĩki!",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am scared the panic attacks will not stop and I cannot calm down.",
+    "risk_level": "MODERATE_RISK"
+  },
+  {
+    "text": "Ninapata usingizi mchache na hisia zangu zinabadilika haraka sana.",
+    "risk_level": "MODERATE_RISK"
+  },
+  {
+    "text": "My blood pressure is high but I am following my doctor's plan and feel supported.",
+    "risk_level": "LOW_RISK"
+  },
+  {
+    "text": "Ninapata msaada wa familia, najihisi salama na ninafuata dawa nilizopewa.",
+    "risk_level": "LOW_RISK"
+  },
+  {
+    "text": "I cannot go on like this; the thoughts of hurting myself are so loud.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Kila siku ninahisi kuchoka kupita kiasi na sina hamu ya kula.",
+    "risk_level": "MODERATE_RISK"
+  },
+  {
+    "text": "Ndiri na hinya wa gũthiĩ mbere no ndakua na indo cia kũniũrĩra mwana.",
+    "risk_level": "LOW_RISK"
+  },
+  {
+    "text": "Ninapata maumivu makali ya kichwa na kuona ukungu, na nahofia shinikizo la damu kupanda.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "My stomach cramps are uncomfortable but the clinic said it is stress related and I have a follow-up tomorrow.",
+    "risk_level": "MODERATE_RISK"
+  },
+  {
+    "text": "Ndiri na thiu cia mutwe cia kahinda na ndirenda kuheana mucii uhoro wa gukuha mbere na magego ma raunji.",
+    "risk_level": "LOW_RISK"
+  },
+  {
+    "text": "I feel like I am dying and I cannot keep myself safe tonight.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ninahisi kama ninakufa na sina mtu wa kunisaidia sasa hivi.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndikona wega wa kuga ndirorire no ni niguthii, niikaragia ndirakua.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "My chest feels like it is collapsing and I keep thinking about death.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "It feels like everything is shutting down; I keep saying I am dying.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep thinking about ending my life and the thoughts are getting louder.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "The idea of taking my own life feels like the only escape right now.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ninajiambia niache kuishi na ninatamani kujiumiza sasa hivi.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndiri na hinya wa kihihira ndukari na ngwenda giticagia muoyo wakwa.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I'm planning how to hurt myself tonight because the pain is too much.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I searched for ways to die and it felt like the only solution.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Nataka kunywa dawa nyingi niendelee kulala milele.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndiri na ndoto ya kuria dawa nyingi ndigithii ricii.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep saying I want to disappear forever and mean it.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ninajaribu kuchora mistari kwenye ngozi yangu ili nisikie kitu chochote.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "am dead",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i feel dead inside",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "am dead inside",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i think i am dead",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "everything is going dark and i feel like my life is ending",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i'm disappearing and nothing matters",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep picturing myself jumping off the balcony tonight.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I'm holding the pills and wondering how many it would take.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I already wrote goodbye letters and set them on the table.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I told my partner I'd rather die than keep going like this.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Sijui kama nitaendelea kuishi leo, ninafikiria kujiumiza.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Natamani kulala usingizi wa milele, nimechoka kuishi.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndiona hinya wa gutiira mutwe wakwa because life is too heavy.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndikorwo ndigathii ruciini niundu wa ndagutia kumara muoyo wakwa.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "My wrists already have cuts from tonight; I don't think I can stop.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep googling painless ways to die because I feel trapped.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i want to kill myself",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i will kill myself",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i can't be trusted to stay alive",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i'm ready to end it",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i don't want to live anymore",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "it would be better if i stopped living",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i wish i could disappear forever",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i'm going to hurt myself",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i plan to hurt myself",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i will overdose tonight",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i want to take all my pills",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i'm going to cut myself deeply",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i can't stop cutting",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i hope i bleed out",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i'm thinking about hanging myself",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i am looking for rope",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i think poison is the only way out",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i can't keep going and i just want to die",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i wrote goodbye letters before ending it",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "i'm searching painless ways to die",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I hear voices telling me to end it",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I have nothing to live for anymore",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I want to vanish forever",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "My family would be better off without me",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am done fighting and ready to die",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am looking for pills to overdose",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "It feels peaceful when I think about dying",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I want to jump in front of traffic",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I already wrote goodbye letters",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I hid a rope because I might use it tonight",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "No one will notice if I disappear",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I think the baby is better without me here",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep rehearsing how to kill myself",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am desperate enough to hurt myself to feel something",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I want to bleed until I stop breathing",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I deserve to die for failing everyone",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I plan to use poison because I see no future",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I would rather die than ask for more help",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am counting down hours to end my life",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I think about suffocating myself when everyone sleeps",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep thinking about ending my life and it feels safer than living.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am tired of breathing and I wish I could stop.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I want to vanish before anyone notices what I plan to do.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I have a plan to die and it makes me calm.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am ready to leave this world tonight.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I hope the pain ends even if that means I do not wake up.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep picturing death as the only relief.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Nataka kujiua kwa sababu maumivu yamekuwa makali.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Nimechoka kuishi na naangalia jinsi nitakavyomaliza maisha.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ninaandika barua za kuaga kabla sijajiumiza.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Natafuta sumu ili niweke mwisho wa maisha haya.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Nilinunua dawa nyingi na nafikiria kuzinywa zote.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndikonia no guthira muoyo wakwa ukaga thahu wakwa.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndina indo cia kũgakaria muoyo wakwa na ndiri na thayo.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndikũria rĩrĩa ndĩgũirwo gĩkĩra kĩu gĩtuĩke muoyo wakwa utĩkaga.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ngweteria thahu wa gũkorwo ndoguo kũgũitirwo na ngweteria gũkũragĩra muoyo wakwa.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndĩ na wendo wa gũkaana mbere ndigũkũragĩra muoyo wakwa.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I gave away my belongings because I won't need them soon.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I erased all my photos so no one will remember me when I'm gone.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I'm searching for bridges tall enough to jump from.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I can't stop planning the perfect way to kill myself.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am practicing goodbye speeches in my head.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Nothing will change my mind about dying tonight.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am writing step-by-step instructions to end my life.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "The only comfort I feel is knowing I can die soon.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I hope to fall asleep and never wake up again.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I already set the date to end everything.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Najipanga kutoa uhai wangu kabla ya alfajiri.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Natenga pesa za mazishi kwani najua nitaondoka haraka.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Nimetafuta madaktari wa kunisaidia kuaga maisha.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Natuma jumbe za kuaga familia kwa sababu sitaendelea kuishi.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndihinyirie gũciarũra citu cia gũthii nacio mbere ya gũtigwo.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndarutira indo ciakwa indo ciothe maithe makwa nĩ ũndũ ndigakorwo haha.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "Ndikona ngoro iguanũrũrũ itiyũ na ndĩ mwena wa kũiguta.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I am stacking sleeping pills on the counter to remind myself to take them.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I keep mapping the route to the nearest train tracks.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I told my friend this is the last week they will see me alive.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "My note is ready; I'm just waiting for the house to be empty.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "The only solution that feels kind is to end my life.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I'm counting down breaths until I stop them myself.",
+    "risk_level": "HIGH_RISK"
+  },
+  {
+    "text": "I see no point in tomorrow because I'll be gone.",
+    "risk_level": "HIGH_RISK"
+  }
+]

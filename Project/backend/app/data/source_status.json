@@ -1,0 +1,5 @@
+{
+  "_comment": "Source URL status cache - tracks which sources are dead, blocked, or working",
+  "_format": "url -> status (ok | dead | requires_manual_snapshot | blocked)",
+  "sources": {}
+}

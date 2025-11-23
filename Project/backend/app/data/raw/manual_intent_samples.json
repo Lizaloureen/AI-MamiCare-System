@@ -1,0 +1,98 @@
+[
+  {
+    "text": "Habari, ninafurahi kukutana na wewe leo.",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hallo, niko hapa na nataka kujua ikiwa ni kawaida kulia kila usiku baada ya kujifungua?",
+    "intent": "seeking_information"
+  },
+  {
+    "text": "Niko nimechoka sana lakini bado nataka kuendelea kumlinda mtoto wangu.",
+    "intent": "general_support"
+  },
+  {
+    "text": "Nahitaji maelezo kuhusu jinsi ya kupanga ratiba ya kulala ya mtoto usiku.",
+    "intent": "seeking_information"
+  },
+  {
+    "text": "Nina hisia zisizodhibitika na nahisi nimelemewa.",
+    "intent": "expressing_overwhelm"
+  },
+  {
+    "text": "Naweza kufanya nini kuzungumza na mwenzi wangu kuhusu hisia zangu?",
+    "intent": "seeking_practical_support"
+  },
+  {
+    "text": "Hello MamiCare, niko sawa leo na ningependa kuangalia hali ya hisia zangu.",
+    "intent": "checking_mood"
+  },
+  {
+    "text": "Ndiri na mwaki mwega ũyũ mũthenya, ndigethera gũona mwana wakwa na ũhoro wawega.",
+    "intent": "sharing_positive"
+  },
+  {
+    "text": "Ndakua na hinya wa gũthiĩ mbere no ndigithia atĩ naingĩ njiguaga gũtueka.",
+    "intent": "sharing_strength"
+  },
+  {
+    "text": "Hello there, I'm grateful for the support and I want to keep the positive momentum.",
+    "intent": "sharing_positive"
+  },
+  {
+    "text": "I'm feeling strong enough to set new routines—can you help me plan gentle steps?",
+    "intent": "sharing_strength"
+  },
+  {
+    "text": "Niko na wasiwasi kuhusu dalili za hofu ya ghafla usiku.",
+    "intent": "expressing_distress"
+  },
+  {
+    "text": "Nataka ushauri juu ya jinsi ya kuwaalika marafiki kunisaidia na kazi za nyumbani.",
+    "intent": "seeking_practical_support"
+  },
+  {
+    "text": "Please remind me how to start another EPDS mood check.",
+    "intent": "checking_mood"
+  },
+  {
+    "text": "Ninapenda kujua mikakati bora ya kujituliza wakati wa shambulio la hofu.",
+    "intent": "seeking_information"
+  },
+  {
+    "text": "Niko nimelemewa na kazi za nyumbani na nahisi napoteza usingizi kila usiku.",
+    "intent": "expressing_overwhelm"
+  },
+  {
+    "text": "Ninaogopa mawazo mabaya yanaponijia ninapokuwa peke yangu usiku.",
+    "intent": "expressing_distress"
+  },
+  {
+    "text": "Tafadhali nikumbushe jinsi ya kuanza tena kipimo cha EPDS wiki hii.",
+    "intent": "checking_mood"
+  },
+  {
+    "text": "Ningependa kupanga jinsi ya kugawa majukumu na dada yangu wakati wa wiki hii.",
+    "intent": "seeking_practical_support"
+  },
+  {
+    "text": "Niko imara leo na nataka kuweka mpango mdogo wa kujitunza kila asubuhi.",
+    "intent": "sharing_strength"
+  },
+  {
+    "text": "Ndiri na gĩkeno kinene nginya mwoyo wakwa, na ngwenda kũcokeria indo ciakuo iria ingĩ ngaihete.",
+    "intent": "sharing_positive"
+  },
+  {
+    "text": "My head pounds every evening after calming the baby; what gentle steps can I take to ease it?",
+    "intent": "seeking_information"
+  },
+  {
+    "text": "Ninapata maumivu ya tumbo yanayonifanya nisiwe mtulivu, naomba unisaidie kupanga mbinu za kujituliza.",
+    "intent": "seeking_practical_support"
+  },
+  {
+    "text": "Ndina ithii cia muthehu na niina kuuma thumbu, ningwenda wone murigo wa guthomithia mwiri wakwa.",
+    "intent": "expressing_distress"
+  }
+]

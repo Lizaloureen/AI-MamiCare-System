@@ -1,0 +1,51 @@
+
+================================================================================
+MAMICARE TURN-BY-TURN CONVERSATION TESTS
+Testing: English, Kiswahili, Gikuyu
+================================================================================
+
+[OK] Connected to MongoDB
+
+
+================================================================================
+  TEST 1: ENGLISH (EN) - 3-Turn Conversation
+================================================================================
+
+Sending Turn 1... (expecting LOW_RISK)
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Downloads\Project\test_multilingual_conversations.py", line 411, in main
+    en_session = await test_english_conversation()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Downloads\Project\test_multilingual_conversations.py", line 125, in test_english_conversation
+    print_turn(1, user_msg_1, response_1.bot_reply, response_1.risk_level_text, language)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Downloads\Project\test_multilingual_conversations.py", line 35, in print_turn
+    print(f"{'\u2500'*80}")
+    ~~~~~^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-79: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Downloads\Project\test_multilingual_conversations.py", line 439, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Python314\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Python314\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\ADMIN\Downloads\Project\test_multilingual_conversations.py", line 432, in main
+    print(f"\n\u274c ERROR: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 2: character maps to <undefined>

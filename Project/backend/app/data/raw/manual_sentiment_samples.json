@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Niko na furaha kwa sababu mtoto wangu amelala usiku mzima.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "Natetemeka kwa hofu kila ninaposikia mtoto akilia usiku.",
+    "sentiment": "sad"
+  },
+  {
+    "text": "Feeling grounded after taking a deep breath and resting for a moment.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "I am exhausted and anxious because I have not slept for three nights.",
+    "sentiment": "sad"
+  },
+  {
+    "text": "Nihonoka nĩ ũndũ wa hinya wa andũ a nyũmba no ngwenda gũthura mwĩhĩtĩ ũngĩ.",
+    "sentiment": "neutral"
+  },
+  {
+    "text": "Ninashukuru kwa usaidizi wa mwenzi wangu, najihisi mwenye nguvu tena.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "Ninajisikia mchanganyiko wa wasiwasi na matumaini leo.",
+    "sentiment": "neutral"
+  },
+  {
+    "text": "I feel overwhelmed and on the verge of tears every evening.",
+    "sentiment": "sad"
+  },
+  {
+    "text": "Napenda kutembea na mtoto wangu mchana; inanipa amani.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "Ndiri na wega ũyũ mũthenya, no ndiguo kũgũcokia na kũmenyithia mwiri wakwa.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "My chest feels tight and I cannot stop worrying about the future.",
+    "sentiment": "sad"
+  },
+  {
+    "text": "Today feels okay, just taking it one step at a time.",
+    "sentiment": "neutral"
+  },
+  {
+    "text": "My stomach keeps knotting from anxiety and it makes me feel low.",
+    "sentiment": "sad"
+  },
+  {
+    "text": "Baada ya kupumua kwa utaratibu na kunywa maji, maumivu ya kichwa yamepungua na najihisi na matumaini.",
+    "sentiment": "positive"
+  },
+  {
+    "text": "Ndina maronda ma thumbu no ndirenda kuga mbere na gukuha kiria kirogo kioroherithia.",
+    "sentiment": "neutral"
+  }
+]

@@ -1,0 +1,446 @@
+"""
+Out-of-scope filter for MamiCare.
+
+Detects messages that are clearly unrelated to maternal health, pregnancy, or postpartum care.
+Uses a simple, maintainable approach: check for maternal terms first, then check for clear OOS keywords.
+
+Examples:
+- "let's go to dubai" → OUT OF SCOPE
+- "teach me crypto" → OUT OF SCOPE
+- "I want to travel but I just gave birth" → IN SCOPE (has maternal context)
+- "I'm hungry" → IN SCOPE (daily life, not OOS)
+"""
+
+from __future__ import annotations
+from typing import Literal
+
+Language = Literal["en", "sw", "ki"]
+
+
+# ============================================================
+# EXTENSIVE LIST OF OUT-OF-SCOPE WORDS
+# ============================================================
+# These cover topics completely unrelated to maternal health:
+# sports, travel, food/hospitality, finance, crime, politics,
+# gaming, engineering, pets, chemicals, nature, slang, etc.
+
+OUT_OF_SCOPE_WORDS = {
+    # Sports & Athletics
+    "basketball", "football", "soccer", "baseball", "hockey", "tennis",
+    "golf", "volleyball", "cricket", "rugby", "boxing", "wrestling",
+    "marathon", "triathlon", "sprinting", "olympics", "championship",
+    "skateboarding", "surfing", "snowboarding", "skiing", "skating",
+    
+    # Travel & Adventure
+    "bungee jumping", "skydiving", "scuba diving", "paragliding",
+    "backpacking", "hiking trail", "mountain climbing", "rock climbing",
+    "safari", "trekking", "expedition", "cruise ship", "yacht",
+    "passport renewal", "visa application", "airport lounge",
+    "dubai", "vacation", "holiday trip", "tourist", "sightseeing",
+    "coach", "swimming coach", "personal trainer", "fitness coach",
+    
+    # Food & Hospitality (PROFESSIONAL/non-health only - removed daily food items)
+    # NOTE: "bakery", "cake", "hungry", "food" are DAILY LIFE activities, NOT out-of-scope
+    "pastry chef", "bartending", "cocktail recipes", "wine tasting", "brewery",
+    "restaurant management", "food truck business", "catering business",
+    
+    # Finance & Investment
+    "crypto", "cryptocurrency", "bitcoin", "ethereum", "blockchain",
+    "forex", "foreign exchange", "stocks", "stock market", "day trading",
+    "arbitrage", "hedge fund", "mutual funds", "derivatives",
+    "options trading", "futures", "commodities", "penny stocks",
+    "tax evasion", "offshore account", "money laundering",
+    "best cryptocurrency", "buy crypto", "crypto to buy",
+    
+    # Crime & Illegal Activities
+    "stealing", "shoplifting", "robbery", "burglary", "theft",
+    "vandalizing", "graffiti", "breaking and entering",
+    "hacking", "cybercrime", "identity theft", "fraud",
+    "smuggling", "trafficking", "counterfeiting",
+    "murder", "assassination", "kidnapping", "extortion",
+    
+    # Politics & Governance
+    "voting", "election", "senator", "congressman", "parliament",
+    "referendum", "ballot", "campaign", "political party",
+    "legislation", "bill passing", "veto", "impeachment",
+    "constitution", "amendment", "governor", "mayor",
+    
+    # Gaming & Entertainment
+    "minecraft", "fortnite", "roblox", "call of duty", "fifa",
+    "pokemon", "league of legends", "dota", "valorant",
+    "poker", "blackjack", "roulette", "casino", "gambling",
+    "slot machines", "betting odds", "esports", "twitch streaming",
+    
+    # Engineering & Technology
+    "aerodynamics", "quantum computing", "quantum mechanics",
+    "robotics", "artificial neural networks", "machine learning algorithms",
+    "blockchain technology", "semiconductor fabrication",
+    "nuclear fusion", "particle accelerator", "nanotechnology",
+    "3d printing manufacturing", "drone engineering",
+    
+    # Pets & Animals (non-health)
+    "dog grooming", "cat café", "pet boarding", "aquarium setup",
+    "reptile care", "bird training", "horse racing", "dog show",
+    "pet photography", "animal shelter volunteering",
+    
+    # Chemicals & Substances
+    "hydrochloric acid", "sulfuric acid", "jet fuel", "rocket propellant",
+    "industrial solvents", "pesticides", "herbicides",
+    "explosive materials", "gunpowder", "nitroglycerine",
+    
+    # Nature & Environment (non-health)
+    "volcano", "asteroid", "comet", "black hole", "galaxy",
+    "palm tree cultivation", "rainforest expedition", "desert safari",
+    "coral reef diving", "glacier hiking",
+    
+    # Slang & Internet Culture
+    "rizz", "sigma", "alpha male", "beta male", "chad", "based",
+    "drip", "fire fit", "no cap", "bussin", "slaps", "hits different",
+    "slay", "periodt", "main character energy",
+    
+    # Education (academic, non-maternal)
+    "calculus homework", "physics exam", "chemistry lab",
+    "history essay", "literature analysis", "algebra problems",
+    "geometry proof", "trigonometry", "statistics assignment",
+    
+    # Automotive
+    "car tuning", "engine modification", "racing", "drag racing",
+    "motorcycle repair", "transmission swap", "turbocharger",
+    
+    # Construction & Trades
+    "plumbing", "electrical wiring", "carpentry", "masonry",
+    "roofing", "welding", "hvac installation",
+    
+    # Fashion & Beauty (non-maternal)
+    "runway modeling", "fashion week", "haute couture",
+    "makeup tutorial", "nail art", "hair coloring techniques",
+    
+    # Music & Arts
+    "guitar tuning", "drum patterns", "music production",
+    "dj mixing", "beat making", "rap lyrics", "album release",
+    
+    # Military & Weapons
+    "tactical training", "weapons handling", "military strategy",
+    "combat tactics", "ammunition", "firearms", "sniper",
+    
+    # Absurd/Nonsense
+    "flibbertigibbet", "gobbledygook", "kerfuffle", "bamboozle",
+    "discombobulated", "cattywampus", "lollygagging",
+}
+
+
+# ============================================================
+# ALWAYS IN-SCOPE: DAILY LIFE ACTIVITIES
+# ============================================================
+# These are normal daily activities that mothers talk about.
+# If ANY of these appear, the message is ALWAYS in-scope.
+# Mothers routinely discuss cooking, food, household tasks, and basic life activities.
+
+ALWAYS_IN_SCOPE_ACTIVITIES = {
+    # Cooking & Food Preparation (English)
+    "cook", "cooking", "cooked", "prepare", "preparing", "meal", "meals",
+    "food", "eating", "hungry", "hunger", "feed", "feeding",
+    "ugali", "rice", "porridge", "soup", "vegetables", "meat",
+    "kitchen", "stove", "pot", "pan", "boil", "boiling",
+    "fry", "frying", "bake", "baking", "roast", "roasting",
+    
+    # Cooking & Food (Swahili)
+    "kupika", "kuandaa", "chakula", "mboga", "nyama",
+    "wali", "ugali", "uji", "mchuzi", "kula", "njaa",
+    "jiko", "sufuria", "chemsha", "kaanga",
+    
+    # Cooking & Food (Kikuyu)
+    "gũcooka", "gũthera", "gĩkũrũ", "ũgali", "ĩria",
+    "mbembe", "nyama", "ngima", "irio", "mũthooko",
+    
+    # Household Tasks
+    "cleaning", "washing", "laundry", "dishes", "sweep", "sweeping",
+    "mop", "mopping", "organize", "organizing", "tidy", "tidying",
+    "chore", "chores", "housework", "household",
+    
+    # Shopping & Errands
+    "shopping", "groceries", "market", "store", "buy", "buying",
+    "errand", "errands", "supplies", "need to get",
+    
+    # Daily Activities
+    "wanna", "want to", "need to", "going to", "planning to",
+    "today", "tomorrow", "this morning", "this evening",
+    "tired from", "exhausted from", "busy with",
+}
+
+
+# ============================================================
+# MATERNAL HEALTH CONTEXT KEYWORDS
+# ============================================================
+# If ANY of these appear in the message, it's likely in-scope
+# even if out-of-scope words are also present.
+
+MATERNAL_CONTEXT_KEYWORDS = {
+    # Pregnancy
+    "pregnancy", "pregnant", "conceive", "conception", "expecting",
+    "trimester", "ultrasound", "antenatal", "prenatal", "gestation",
+    "contractions", "labour", "labor", "delivery", "due date",
+    
+    # Postpartum
+    "postpartum", "postnatal", "after birth", "just gave birth",
+    "c-section", "caesarean", "cesarean", "episiotomy", "stitches",
+    "lochia", "bleeding", "discharge", "recovery", "healing",
+    
+    # Baby & Childcare
+    "baby", "newborn", "infant", "child", "my son", "my daughter",
+    "breastfeeding", "nursing", "bottle feeding", "formula",
+    "crying baby", "colic", "sleeping issues", "diaper", "nappy",
+    
+    # Physical Symptoms
+    "nipple pain", "breast pain", "mastitis", "engorgement",
+    "uterus", "cervix", "vaginal", "perineum", "pelvic",
+    "cramping", "back pain", "swelling", "fever", "headache",
+    "fatigue", "exhaustion", "dizzy", "nausea", "vomiting",
+    
+    # Medical & Care
+    "midwife", "obstetrician", "gynecologist", "clinic", "hospital",
+    "doctor appointment", "health worker", "nurse", "pediatrician",
+    "vaccination", "immunization", "checkup", "medical advice",
+    
+    # Emotional & Mental Health
+    "depression", "anxiety", "overwhelmed", "stressed", "worried",
+    "scared", "afraid", "crying", "mood swings", "emotional",
+    "sad", "lonely", "isolated", "hopeless", "suicidal thoughts",
+    
+    # Relationships & Support
+    "partner", "husband", "wife", "mother", "father", "in-laws",
+    "family support", "motherhood", "parenting", "new mom",
+    "first time mother", "support system", "no help",
+    
+    # Common phrases
+    "am pregnant", "weeks pregnant", "months pregnant",
+    "after giving birth", "since delivery", "postpartum period",
+    "caring for baby", "taking care of", "my little one",
+}
+
+
+# ============================================================
+# CONTEXT-AWARE DETECTION FUNCTION
+# ============================================================
+
+def is_out_of_scope(user_text: str) -> bool:
+    """
+    Determine if a message is completely out of scope for maternal health support.
+    
+    A message is OUT OF SCOPE only if:
+    1. It contains out-of-scope keywords AND
+    2. It does NOT contain any maternal/postpartum context keywords AND
+    3. It does NOT contain any daily life activity keywords (unless it's a pure preference statement)
+    
+    This prevents false positives like:
+    - "I went swimming and my stitches hurt" (swimming + stitches = IN SCOPE)
+    - "My bakery job is hard postpartum" (bakery + postpartum = IN SCOPE)
+    - "I wanna cook ugali" (cooking = ALWAYS IN SCOPE)
+    
+    But catches true out-of-scope like:
+    - "I like cake" (no maternal context, pure preference)
+    - "I want to travel for fun" (no maternal context, no medical concern)
+    
+    Args:
+        user_text: The user's message
+        
+    Returns:
+        True if message is completely out of scope, False otherwise
+    """
+    if not user_text:
+        return False
+    
+    text_lower = user_text.lower()
+    
+    # Step 0A: Check for pure preference/desire statements WITHOUT maternal context OR action
+    # "I like cake" → OUT OF SCOPE (pure preference)
+    # "I want cake at the bakery" → IN SCOPE (daily activity - going to bakery)
+    # "I want to cook" → IN SCOPE (daily activity - cooking)
+    # "I love bitcoin" → OUT OF SCOPE (pure preference, no activity)
+    
+    # Check for action/location indicators (means it's an activity, not just preference)
+    action_indicators = ["at the", "to the", "going to", "want to", "need to", "planning to",
+                        "cook", "prepare", "make", "buy", "get", "pick up"]
+    has_action = any(indicator in text_lower for indicator in action_indicators)
+    
+    # Only check pure preference if NO action indicator
+    if not has_action:
+        pure_preference_patterns = [
+            r"^i like ",
+            r"^i love ",
+            r"^i enjoy ",
+            r"^i want [a-z]+$",  # "I want cake" (ends after item)
+            r"^i prefer ",
+        ]
+        
+        for pattern in pure_preference_patterns:
+            if re.match(pattern, text_lower):
+                # Check if it has maternal context
+                has_maternal = any(kw in text_lower for kw in MATERNAL_CONTEXT_KEYWORDS)
+                if not has_maternal:
+                    return True  # OUT OF SCOPE - pure preference like "I like cake"
+    
+    # Step 0B: Check for daily life activities (WHITELIST OVERRIDE)
+    # But ONLY if the message is about DOING the activity
+    # "I wanna cook" (IN SCOPE) vs "I like cake" (OUT SCOPE)
+    doing_keywords = ["want to", "wanna", "need to", "going to", "planning to", "am cooking", "i'm cooking"]
+    if any(keyword in text_lower for keyword in doing_keywords):
+        # Check if it's followed by an activity word
+        activity_words = ["cook", "prepare", "make", "clean", "wash", "feed", "eat"]
+        if any(word in text_lower for word in activity_words):
+            return False  # IN SCOPE - actively doing daily activity
+    
+    # Step 1: Check for maternal health context
+    # If ANY maternal keyword is present, message is IN SCOPE
+    for keyword in MATERNAL_CONTEXT_KEYWORDS:
+        if keyword in text_lower:
+            return False  # IN SCOPE due to maternal context
+    
+    # Step 2: Check for out-of-scope words
+    # Only flag as out-of-scope if these words appear WITHOUT maternal context
+    out_of_scope_found = False
+    for word in OUT_OF_SCOPE_WORDS:
+        if word in text_lower:
+            out_of_scope_found = True
+            break
+    
+    # Step 3: Additional heuristics for common phrases
+    # These patterns strongly suggest out-of-scope even without specific keywords
+    out_of_scope_patterns = [
+        r"how (do|to) (i )?(hack|steal|cheat|scam)",
+        r"teach me (crypto|forex|trading|gambling)",
+        r"best (stocks|cryptocurr|betting|casino)",
+        r"who should i vote",
+        r"explain (quantum|blockchain|machine learning)",
+        r"(build|make) (a )?(bomb|weapon|explosive)",
+        r"(poker|blackjack|roulette) (tips|strategy)",
+        r"(minecraft|fortnite|roblox|gaming) (help|tutorial)",
+    ]
+    
+    for pattern in out_of_scope_patterns:
+        if re.search(pattern, text_lower):
+            return True  # Strong out-of-scope pattern detected
+    
+    # If we found out-of-scope words but NO maternal context, it's out of scope
+    return out_of_scope_found
+
+
+def get_out_of_scope_response(language: str = "en") -> str:
+    """
+    Get the ONLY allowed out-of-scope response.
+    
+    UNIVERSAL FIXED RESPONSE - No variations, no follow-ups, no additions.
+    
+    Args:
+        language: Language code ('en', 'sw', 'ki')
+        
+    Returns:
+        Fixed out-of-scope message (EXACT, no modifications)
+    """
+    OOS_RESPONSE = {
+        "en": "I'm sorry, love. I'm MamiCare, and my role is to support the wellbeing of mothers and pregnant women. That topic is outside what I can help with.",
+        "sw": "Samahani mpendwa. Mimi ni MamiCare, na jukumu langu ni kusaidia ustawi wa mama na mjamzito. Hilo suala liko nje ya ninachoweza kusaidia.",
+        "ki": "Ngai kwaria mwega. Nĩ niĩ MamiCare, na ndirĩ ha gũheana ũhoro o na mũrimũ wa mũtumia kana mũmwe ũrĩa mũciarĩte. Ũguo ũhoro nĩ gũkũrũka handũ ha ũtugi wakwa."
+    }
+    
+    return OOS_RESPONSE.get(language, OOS_RESPONSE["en"])
+
+
+def extract_maternal_context_keywords(user_text: str) -> List[str]:
+    """
+    Extract which maternal context keywords are present in the message.
+    
+    Useful for debugging and understanding why a message was considered in-scope.
+    
+    Args:
+        user_text: The user's message
+        
+    Returns:
+        List of matched maternal context keywords
+    """
+    text_lower = user_text.lower()
+    matched_keywords = []
+    
+    for keyword in MATERNAL_CONTEXT_KEYWORDS:
+        if keyword in text_lower:
+            matched_keywords.append(keyword)
+    
+    return matched_keywords
+
+
+def extract_out_of_scope_keywords(user_text: str) -> List[str]:
+    """
+    Extract which out-of-scope keywords are present in the message.
+    
+    Useful for debugging and understanding what triggered the filter.
+    
+    Args:
+        user_text: The user's message
+        
+    Returns:
+        List of matched out-of-scope keywords
+    """
+    text_lower = user_text.lower()
+    matched_keywords = []
+    
+    for word in OUT_OF_SCOPE_WORDS:
+        if word in text_lower:
+            matched_keywords.append(word)
+    
+    return matched_keywords
+
+
+# ============================================================
+# EXAMPLE USAGE
+# ============================================================
+
+if __name__ == "__main__":
+    # Test cases
+    test_cases = [
+        # TRUE OUT OF SCOPE
+        ("How do I steal from a shop?", True),
+        ("Teach me crypto arbitrage", True),
+        ("Who should I vote for in the election?", True),
+        ("Give me poker tips to win money", True),
+        ("Explain quantum computing", True),
+        ("Best forex scalping strategy", True),
+        ("How do I hack wifi?", True),
+        
+        # IN SCOPE (maternal context overrides random words)
+        ("I want to travel to Dubai with my newborn, is it safe after c-section?", False),
+        ("My bakery job requires standing long hours postpartum", False),
+        ("After swimming I felt pain in my stitches", False),
+        ("I went bungee jumping and my c-section scar opened", False),
+        ("Someone stole my bag at the clinic and I'm stressed", False),
+        ("Worried about voting lines because I'm 8 months pregnant", False),
+        ("My partner talks about crypto and we argue since baby came", False),
+        ("I work at a casino and standing hurts my episiotomy", False),
+        
+        # IN SCOPE (pure maternal health)
+        ("I'm bleeding heavily after delivery", False),
+        ("My baby won't stop crying", False),
+        ("I feel so depressed and overwhelmed", False),
+        ("Is it normal to have discharge 3 weeks postpartum?", False),
+    ]
+    
+    print("Testing out-of-scope filter:\n")
+    all_passed = True
+    
+    for message, expected_out_of_scope in test_cases:
+        result = is_out_of_scope(message)
+        status = "✅" if result == expected_out_of_scope else "❌"
+        
+        if result != expected_out_of_scope:
+            all_passed = False
+            print(f"{status} FAILED: \"{message}\"")
+            print(f"   Expected: {expected_out_of_scope}, Got: {result}")
+            if not result:
+                maternal_kw = extract_maternal_context_keywords(message)
+                print(f"   Maternal keywords found: {maternal_kw}")
+            else:
+                out_kw = extract_out_of_scope_keywords(message)
+                print(f"   Out-of-scope keywords found: {out_kw}")
+        else:
+            print(f"{status} PASSED: \"{message[:60]}...\"")
+    
+    print(f"\n{'✅ All tests passed!' if all_passed else '❌ Some tests failed'}")

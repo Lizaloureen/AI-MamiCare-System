@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap");
+
+:root {
+  /* Surfaces */
+  --color-bg-main: #fff8f3;
+  --color-bg-soft: #ffece4;
+  --color-bg-alt: #f0f4f6;
+  --color-card: #ffffff;
+
+  /* Brand */
+  --color-brand: #ff7d6e;
+  --color-brand-dark: #e25a4f;
+  --color-secondary: #3c7e7b;
+  --color-accent: #ffd58a;
+  --color-clay: #c18f65;
+
+  /* Text */
+  --color-text-main: #24333f;
+  --color-text-muted: #6b7280;
+  --color-text-soft: #6b7280;
+
+  /* States */
+  --color-success: #1f9a60;
+  --color-error: #d64545;
+  --color-info: #2563eb;
+  --color-danger-soft: #fde2e0;
+  --color-danger-text: #b42318;
+  --color-border-subtle: #f3dfd7;
+
+  /* Layout */
+  --radius-card: 28px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 40px 120px -60px rgba(10, 20, 15, 0.45);
+  --shadow-card: 0 35px 80px -40px rgba(2, 32, 29, 0.6);
+
+  --font-heading: "Poppins", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Nunito", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-main);
+  background: var(--color-bg-main);
+  line-height: 1.6;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-forest);
+  margin: 0 0 0.35em;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 1em;
+  color: var(--color-text-muted);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --radius-card: 22px;
+  }
+}

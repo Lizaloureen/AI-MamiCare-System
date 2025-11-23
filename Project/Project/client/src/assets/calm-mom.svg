@@ -1,0 +1,26 @@
+<svg width="320" height="260" viewBox="0 0 320 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="grad-gown" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="grad-baby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fda4af"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="296" height="236" rx="36" fill="url(#grad-sky)" />
+  <path d="M60 200C72 166 118 152 144 164C170 176 214 172 240 194C248 200 254 210 256 220H60V200Z" fill="#ede9fe"/>
+  <path d="M186 74C198 62 218 60 230 70C242 80 244 100 234 112L204 148C194 160 176 162 164 152C152 142 150 122 160 110L186 74Z" fill="url(#grad-baby)"/>
+  <path d="M102 82C110 58 138 48 160 58C182 68 192 94 182 118L148 202C144 212 132 216 122 212C112 208 106 198 108 188L120 134L102 82Z" fill="url(#grad-gown)"/>
+  <path d="M164 72C176 72 186 62 186 50C186 38 176 28 164 28C152 28 142 38 142 50C142 62 152 72 164 72Z" fill="#fbbf24"/>
+  <path d="M110 90C120 80 134 78 146 84C160 92 168 108 162 124L152 154C144 176 118 182 102 168C90 158 88 140 96 126L110 90Z" fill="#fef9c3"/>
+  <circle cx="175" cy="46" r="6" fill="#1f2937"/>
+  <circle cx="153" cy="46" r="6" fill="#1f2937"/>
+  <path d="M158 62C162 66 170 66 174 62" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+  <path d="M214 148C222 154 226 166 222 176C216 188 202 194 190 188L156 172C142 166 136 150 142 136C148 122 164 116 178 122L214 148Z" fill="#fef3c7"/>
+</svg>
