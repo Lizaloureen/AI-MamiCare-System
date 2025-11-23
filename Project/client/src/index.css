@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+h4, h5, h6, p, span, li {
+  font-family: "Inter", sans-serif;
+}
+
+/* Container just for spacing */
+.form-container {
+  max-width: 300px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Input field */
+.input-field {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  margin-top: -15px;
+  margin-bottom: -10px;
+  font-family: "Inter", sans-serif;
+}
+
+.input-field:focus {
+  border-color: #2563eb; /* blue-600 */
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3);
+}
+
+/* Blue button */
+.blue-button {
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Inter", sans-serif;
+  color: white;
+  background-color: #2563eb; /* blue-600 */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s, transform 0.1s;
+  margin-top: 30px
+}
+
+.blue-button:hover {
+  background-color: #1d4ed8; /* darker blue */
+}
+
+.blue-button:active {
+  transform: scale(0.97);
+}
+
+.blue-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.4);
+}
+/* commit test 8 */
+/* commit test 29 */
